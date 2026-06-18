@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Generator using RAG</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1> Quiz Generator using RAG</h1>
+
+        <div class="upload-section">
+
+            <h2>Upload Document</h2>
+
+            <input
+                type="file"
+                id="pdfFile"
+                accept=".pdf"
+            >
+
+            <button id="generateBtn">
+                Generate Quiz
+            </button>
+
+        </div>
+
+        <div id="loading" class="hidden">
+            Generating Quiz...
+        </div>
+
+        <div id="quizContainer">
+
+        </div>
+
+        <div class="submit-section hidden" id="submitSection">
+
+            <button id="submitQuizBtn">
+                Submit Quiz
+            </button>
+
+        </div>
+
+        <div id="result">
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

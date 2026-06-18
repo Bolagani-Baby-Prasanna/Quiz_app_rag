@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+
+    padding: 30px;
+}
+
+.container {
+    width: 900px;
+    max-width: 100%;
+
+    background: rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    border-radius: 20px;
+
+    padding: 35px;
+
+    color: white;
+
+    box-shadow:
+        0 8px 32px rgba(0,0,0,0.25);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.4rem;
+}
+
+.upload-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.upload-section h2 {
+    margin-bottom: 15px;
+}
+
+input[type="file"] {
+    display: block;
+    margin: 15px auto;
+    color: white;
+}
+
+button {
+    padding: 14px 28px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: white;
+    color: #5b3cc4;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow:
+        0 8px 20px rgba(0,0,0,0.2);
+}
+
+.question-card {
+    background: rgba(255,255,255,0.12);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    border-radius: 15px;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    transition: all 0.3s ease;
+}
+
+.question-card:hover {
+    transform: scale(1.02);
+}
+
+.question {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.option {
+    padding: 8px 0;
+}
+
+.option input {
+    margin-right: 10px;
+}
+
+.submit-section {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#loading {
+    text-align: center;
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+#result {
+    margin-top: 25px;
+
+    text-align: center;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    color: #ffe082;
+}
+
+.hidden {
+    display: none;
+}
